@@ -33,7 +33,7 @@ Human3.0 基于 Dan Koe 的 Human 3.0 框架，把人生发展拆成四个象限
 ## 仓库
 
 - GitHub（公开）：<https://github.com/DSH-Tribe2026/human3.0>
-- CNB：<https://cnb.cool/yuleague/human3.0>
+- CNB：<https://cnb.cool/yuleague/Dtribe/human3.0>
 
 ## 当前状态
 
