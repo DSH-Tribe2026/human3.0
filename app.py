@@ -54,7 +54,6 @@ with gr.Blocks(title="创空间 Human3.0") as demo:
     gr.Markdown("# 创空间 Human3.0\n**Dke（蛋壳）** · AI 人生战略访谈与阶段性规划\n\n> 访谈结果仅供自我梳理参考，不构成医疗/心理诊断。")
     chatbot = gr.Chatbot(
         value=[{"role": "assistant", "content": "你好，我是 Dke（蛋壳）。我们先从最重要的问题开始：你现在最想改变、但一直卡住的一件事是什么？"}],
-        type="messages",
         height=440,
     )
     msg = gr.Textbox(label="你的回答", placeholder="输入回答，按 Enter 发送", lines=2)
