@@ -60,4 +60,4 @@ with gr.Blocks(title="创空间 Human3.0") as demo:
     msg.submit(chat, [msg, chatbot], [msg, chatbot])
 
 if __name__ == "__main__":
-    demo.launch(server_name="0.0.0.0", server_port=7860, show_api=False)
+    demo.launch(server_name="0.0.0.0", server_port=7860)
