@@ -30,6 +30,7 @@ Human3.0 基于 Dan Koe 的 Human 3.0 框架，把人生发展拆成四个象限
 - Dke（蛋壳）多轮访谈；
 - 四象限/核心问题/最大杠杆点/90 天计划提示词；
 - 支持用户继续对话做第二轮修正；
+- 支持导出当前方案为 Markdown / PDF；
 - 基于 ModelScope 推理 API（默认 `Qwen/Qwen3.8-Flash-Next`）；
 - 运行密钥通过创空间 Secrets 注入，不写入代码。
 
@@ -37,6 +38,7 @@ Human3.0 基于 Dan Koe 的 Human 3.0 框架，把人生发展拆成四个象限
 
 - [项目立项说明](docs/project-brief.md)
 - [Dke（蛋壳）提示词](docs/dke-prompt.md)
+- [Dke（蛋壳）身份说明](docs/dke-identity.md)
 - [路线图](docs/roadmap.md)
 
 ## 部署
